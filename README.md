@@ -79,7 +79,7 @@ The seven NFR classes follow the **ISO/IEC 25010** quality model.
 ## 🏗️ Framework Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["📝 Agile user story"] --> P["🧹 Preprocessing<br/>clean · normalise · tokenise"]
     P --> B1["🟦 BERT"]
     P --> B2["🟧 DeBERTa"]
