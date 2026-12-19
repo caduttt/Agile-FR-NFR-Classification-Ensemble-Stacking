@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Improving Agile Software Engineering Practices via Automated Functional and Non-Functional Requirements Classification Using Ensemble Stacking"
+authors:
+  - family-names: Tabassum
+    given-names: Sidra
+  - family-names: Bibi
+    given-names: Nazia
+  - family-names: Kumail
+    given-names: Ali
+  - family-names: Rana
+    given-names: Tauseef
+version: 1.0.0
+license: MIT
+keywords: [requirements engineering, NFR classification, stacking ensemble, transformers]

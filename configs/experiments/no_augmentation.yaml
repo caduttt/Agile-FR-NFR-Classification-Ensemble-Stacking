@@ -1,0 +1,8 @@
+# Table 12 "Without augmentation": identical to default but the training split is not augmented.
+# Uses separate data dirs so the augmented run is untouched.
+_base_: ../default.yaml
+experiment_name: run_no_augmentation
+paths:
+  augmented_dir: data/augmented_none
+augmentation:
+  enabled: false

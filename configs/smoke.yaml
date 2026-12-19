@@ -1,0 +1,63 @@
+# =============================================================================
+# CPU smoke test: synthetic data + tiny randomly-initialised backbones.
+# Runs the WHOLE pipeline offline in a few minutes. Numbers are meaningless for the
+# paper - this config only proves that every stage works end to end.
+# =============================================================================
+_base_: default.yaml
+experiment_name: run_smoke
+device: cpu
+
+paths:
+  processed_dir: data/smoke/processed
+  augmented_dir: data/smoke/augmented
+  output_dir: outputs
+
+data:
+  synthetic: true
+  synthetic_size: 1600
+
+augmentation:
+  target_per_class: 160
+  methods: [template_variation]          # paraphrase / back-translation need model downloads
+  filter:
+    use_sentence_transformers: false
+    min_label_prob: 0.10
+
+base_models:
+  max_length: 48
+  stacking_strategy: oof
+  n_folds: 3
+  models:
+    # per-model `train` blocks override the paper learning rates inherited from default.yaml
+    bert:    {checkpoint: tiny-random, train: {lr: 2.0e-3}}
+    deberta: {checkpoint: tiny-random, train: {lr: 2.0e-3}}
+    electra: {checkpoint: tiny-random, train: {lr: 2.0e-3}}
+    t5:      {checkpoint: tiny-random, t5_mode: text2text, train: {lr: 3.0e-3, weight_decay: 0.0}}
+  train:
+    epochs: 8
+    batch_size: 32
+    lr: 2.0e-3
+    warmup_ratio: 0.05
+    fp16: false
+    patience: 4
+    class_weighting: true     # helps tiny random encoders leave the majority-class plateau
+    log_every: 0
+
+meta:
+  train:
+    epochs: 80
+    patience: 15
+    verbose_every: 20
+
+ablation:
+  seeds: [42]
+  no_augmentation_run: null
+
+classical:
+  models: [logistic_regression, linear_svm, complement_nb, random_forest, classical_stacking]
+
+augmentation_study:
+  model: bert
+  settings:
+    No augmentation: []
+    Template variation: [template_variation]

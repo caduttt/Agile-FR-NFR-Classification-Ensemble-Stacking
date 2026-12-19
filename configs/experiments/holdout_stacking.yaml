@@ -1,0 +1,7 @@
+# Cheaper variant: one fine-tuning run per base model (no K-fold cross-fitting).
+# The meta-model is trained on validation-set probabilities (80%), early-stopped and
+# calibrated on the remaining 20% of the validation set.
+_base_: ../default.yaml
+experiment_name: run_holdout
+base_models:
+  stacking_strategy: holdout

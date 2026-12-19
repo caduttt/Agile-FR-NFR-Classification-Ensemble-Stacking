@@ -1,0 +1,23 @@
+# Core
+torch>=2.2
+transformers>=4.44
+tokenizers>=0.19
+sentencepiece>=0.2
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+scipy>=1.11
+pyyaml>=6.0
+matplotlib>=3.8
+tabulate>=0.9
+# Augmentation (optional but used by the default config)
+sentence-transformers>=3.0
+sacremoses>=0.1
+# Notebooks
+jupyter>=1.0
+nbformat>=5.9
+# API
+fastapi>=0.110
+uvicorn>=0.29
+# Dev
+pytest>=8.0

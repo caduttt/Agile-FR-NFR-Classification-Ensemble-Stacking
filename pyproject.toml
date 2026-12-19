@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reqstack"
+version = "1.0.0"
+description = "Transformer stacking ensemble with confidence-aware attention fusion for Agile FR/NFR requirement classification"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Sidra Tabassum" }, { name = "Nazia Bibi" }, { name = "Ali Kumail" }, { name = "Tauseef Rana" },
+]
+keywords = ["requirements engineering", "NFR classification", "user stories", "transformers", "stacking ensemble", "BERT", "DeBERTa", "ELECTRA", "T5"]
+dependencies = [
+  "torch>=2.2", "transformers>=4.44", "tokenizers>=0.19", "sentencepiece>=0.2",
+  "numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4", "scipy>=1.11", "pyyaml>=6.0", "matplotlib>=3.8", "tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+augment = ["sentence-transformers>=3.0", "sacremoses>=0.1"]
+api = ["fastapi>=0.110", "uvicorn>=0.29", "httpx>=0.27"]
+notebooks = ["jupyter>=1.0", "nbformat>=5.9", "seaborn>=0.13"]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+all = ["reqstack[augment,api,notebooks,dev]"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"

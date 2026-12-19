@@ -1,0 +1,83 @@
+text,label
+"As a doctor, I would like the system to lock my account after five failed login attempts.",SE
+"As a customer, I would like the app to run on android and ios.",PO
+"As a visitor, I want to fix defects quickly without affecting other modules so that future changes are cheap.",MN
+"As a developer, I would like role based access control for every profile.",SE
+"As a registered user, I want the system to handle 1000 concurrent users without slowing down so that the system stays responsive.",PE
+"As a support agent, I need the system to tolerate network interruptions so that the service is always there when i need it.",RL
+"As a product owner, I need to assign a ticket to a colleague so that the system stays responsive.",FR
+"As a teacher, I want the system to handle 1000 concurrent users without slowing down.",PE
+"As a visitor, I need no booking data lost if the server crashes so that i can use it without training.",RL
+"As a data analyst, I want the service to recover automatically after a failure so that my work is never interrupted.",RL
+"As a doctor, I want to move the message service to another cloud provider easily so that i can use it anywhere.",PO
+"As a support agent, I want the system to keep running reliably after updates are applied so that future changes are cheap.",MN
+"As a product owner, I want to share a profile with my team so that i can use it anywhere.",FR
+"As a librarian, I would like to comment on a project.",FR
+"As a data analyst, I need to print a task summary so that my records are complete.",FR
+"As a registered user, I want logging that helps diagnose playlist errors.",MN
+"As a patient, I want the code to be modular so that profile features can be changed easily.",MN
+"As a support agent, I want fast response time when saving a event so that i stay informed.",PE
+"As a teacher, I want role based access control for every message.",SE
+"As a driver, I need to learn the system in less than ten minutes so that i make fewer mistakes.",US
+"As a shop owner, I need to receive an email when a invoice is approved so that future changes are cheap.",FR
+"As a registered user, I want the app to support different devices and browsers.",CM
+"As a driver, I would like the client to be adaptable to new hardware platforms.",PO
+"As a driver, I need to delete an existing product so that my work is never interrupted.",FR
+"As a data analyst, I want to view the details of a invoice.",FR
+"As a product owner, I want the system to be available 99.9 percent of the time so that the system stays responsive.",RL
+"As a librarian, I want to search for a invoice by name so that i can track progress.",FR
+"As a guest, I need the profile form to be easy to understand for first time users so that i make fewer mistakes.",US
+"As a accountant, I want the system to share data with the hospital information system.",CM
+"As a registered user, I would like the system to integrate with our existing erp.",CM
+"As a accountant, I want the code to be modular so that appointment features can be changed easily.",MN
+"As a accountant, I want to filter courses by date.",FR
+"As a teacher, I want to reset my password via email so that i stay informed.",FR
+"As a customer, I would like the service to recover automatically after a failure.",RL
+"As a support agent, I want the system to tolerate network interruptions so that my work is never interrupted.",RL
+"As a doctor, I want each ticket component to be unit tested so that future changes are cheap.",MN
+"As a shop owner, I want to create a new record.",FR
+"As a doctor, I would like the dashboard to refresh quickly with large data volumes.",PE
+"As a support agent, I want low memory usage on the product screen.",PE
+"As a support agent, I want only authorised staff to access the event records.",SE
+"As a support agent, I want all profile actions to be logged for audit.",SE
+"As a nurse, I want the task page to load in under two seconds so that i can finish my work.",PE
+"As a guest, I need to search for a invoice by name so that i do not have to wait.",FR
+"As a nurse, I would like to delete an existing document.",FR
+"As a administrator, I want to delete an existing profile.",FR
+"As a visitor, I want to book an appointment for a project so that i save time.",FR
+"As a student, I need to archive an old profile so that i make fewer mistakes.",FR
+"As a driver, I want helpful tooltips on each report field so that i can use it without training.",US
+"As a driver, I would like helpful tooltips on each invoice field.",US
+"As a teacher, I would like helpful tooltips on each profile field.",US
+"As an accountant, I would like to archive an old message.",FR
+"As a developer, I need the system to be installable on windows linux and mac so that i stay informed.",PO
+"As a shop owner, I want the document module to exchange data with third party apis so that we avoid duplicate data entry.",CM
+"As an administrator, I would like role based access control for every course.",SE
+"As a patient, I need the application to be deployed in docker containers so that i can use it anywhere.",PO
+"As a visitor, I want to archive an old appointment so that i can finish my work.",FR
+"As a registered user, I would like to reset my password via email.",FR
+"As a administrator, I want to edit my profile.",FR
+"As a support agent, I need to export the record list to csv so that i can finish my work.",FR
+"As a shop owner, I need the client to be adaptable to new hardware platforms so that i save time.",PO
+"As a student, I would like the document page to load in under two seconds.",RL
+"As a tester, I need the appointment form to be easy to understand for first time users so that i make fewer mistakes.",US
+"As a patient, I would like the platform to support the legacy event database.",CM
+"As a developer, I need the app to work alongside other installed software so that the team can collaborate.",CM
+"As a shop owner, I want the service to recover automatically after a failure so that i save time.",RL
+"As a data analyst, I need to upload a report so that the team can collaborate.",FR
+"As a driver, I need to fix defects quickly without affecting other modules so that developers can work faster.",MN
+"As a tester, I would like the application to be deployed in docker containers.",PO
+"As a doctor, I want to upload a report so that i can use it anywhere.",FR
+"As a manager, I want only authorised staff to access the task records so that i stay informed.",SE
+"As a nurse, I would like the app to support different devices and browsers.",CM
+"As a visitor, I want the system to be available 99.9 percent of the time.",RL
+"As a visitor, I want to add a appointment to my cart so that i can track progress.",FR
+"As a student, I would like to filter invoices by date.",FR
+"As a teacher, I want an intuitive navigation menu so that i make fewer mistakes.",US
+"As a data analyst, I want to learn the system in less than ten minutes.",US
+"As a student, I need the platform to support the legacy project database so that our tools work together.",CM
+"As a support agent, I need passwords to be stored as salted hashes so that attackers cannot misuse the system.",SE
+"As a student, I want each ticket component to be unit tested.",MN
+"As a developer, I want the appointment page to load in under two seconds so that i do not have to wait.",PE
+"As a developer, I need the system to be installable on windows linux and mac so that developers can work faster.",PO
+"As a data analyst, I need to edit my task so that i can finish my work.",FR

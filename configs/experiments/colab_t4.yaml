@@ -1,0 +1,14 @@
+# Colab / single-GPU friendly settings (T4 16 GB): shorter sequences, grad accumulation,
+# 3-fold cross-fitting. Expect slightly lower scores than the full default run.
+_base_: ../default.yaml
+experiment_name: run_colab
+base_models:
+  max_length: 96
+  n_folds: 3
+  train:
+    batch_size: 8
+    grad_accum: 2
+    epochs: 4
+augmentation:
+  t5_paraphrase: {batch_size: 8}
+  back_translation: {batch_size: 8, pivots: [de, fr]}

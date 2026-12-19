@@ -1,0 +1,17 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install (CPU torch)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -e ".[api,dev]"
+      - name: Unit + integration tests
+        run: pytest -q
+      - name: Offline smoke pipeline
+        run: python scripts/run_all.py --config configs/smoke.yaml --set data.synthetic_size=800 base_models.n_folds=2 base_models.train.epochs=3 --stages prepare augment base features meta evaluate
